@@ -1,0 +1,14 @@
+C:\Users\fanat\Documents\college\OOP\Дроби ООП\bin\Debug\net8.0\FractionCalculator.exe
+C:\Users\fanat\Documents\college\OOP\Дроби ООП\bin\Debug\net8.0\FractionCalculator.deps.json
+C:\Users\fanat\Documents\college\OOP\Дроби ООП\bin\Debug\net8.0\FractionCalculator.runtimeconfig.json
+C:\Users\fanat\Documents\college\OOP\Дроби ООП\bin\Debug\net8.0\FractionCalculator.dll
+C:\Users\fanat\Documents\college\OOP\Дроби ООП\bin\Debug\net8.0\FractionCalculator.pdb
+C:\Users\fanat\Documents\college\OOP\Дроби ООП\obj\Debug\net8.0\FractionCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fanat\Documents\college\OOP\Дроби ООП\obj\Debug\net8.0\FractionCalculator.AssemblyInfoInputs.cache
+C:\Users\fanat\Documents\college\OOP\Дроби ООП\obj\Debug\net8.0\FractionCalculator.AssemblyInfo.cs
+C:\Users\fanat\Documents\college\OOP\Дроби ООП\obj\Debug\net8.0\FractionCalculator.csproj.CoreCompileInputs.cache
+C:\Users\fanat\Documents\college\OOP\Дроби ООП\obj\Debug\net8.0\FractionCalculator.dll
+C:\Users\fanat\Documents\college\OOP\Дроби ООП\obj\Debug\net8.0\refint\FractionCalculator.dll
+C:\Users\fanat\Documents\college\OOP\Дроби ООП\obj\Debug\net8.0\FractionCalculator.pdb
+C:\Users\fanat\Documents\college\OOP\Дроби ООП\obj\Debug\net8.0\FractionCalculator.genruntimeconfig.cache
+C:\Users\fanat\Documents\college\OOP\Дроби ООП\obj\Debug\net8.0\ref\FractionCalculator.dll

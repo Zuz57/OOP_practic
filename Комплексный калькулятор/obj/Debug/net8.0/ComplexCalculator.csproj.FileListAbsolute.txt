@@ -1,0 +1,14 @@
+C:\Users\fanat\Documents\college\OOP\Комплексный калькулятор\bin\Debug\net8.0\ComplexCalculator.exe
+C:\Users\fanat\Documents\college\OOP\Комплексный калькулятор\bin\Debug\net8.0\ComplexCalculator.deps.json
+C:\Users\fanat\Documents\college\OOP\Комплексный калькулятор\bin\Debug\net8.0\ComplexCalculator.runtimeconfig.json
+C:\Users\fanat\Documents\college\OOP\Комплексный калькулятор\bin\Debug\net8.0\ComplexCalculator.dll
+C:\Users\fanat\Documents\college\OOP\Комплексный калькулятор\bin\Debug\net8.0\ComplexCalculator.pdb
+C:\Users\fanat\Documents\college\OOP\Комплексный калькулятор\obj\Debug\net8.0\ComplexCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fanat\Documents\college\OOP\Комплексный калькулятор\obj\Debug\net8.0\ComplexCalculator.AssemblyInfoInputs.cache
+C:\Users\fanat\Documents\college\OOP\Комплексный калькулятор\obj\Debug\net8.0\ComplexCalculator.AssemblyInfo.cs
+C:\Users\fanat\Documents\college\OOP\Комплексный калькулятор\obj\Debug\net8.0\ComplexCalculator.csproj.CoreCompileInputs.cache
+C:\Users\fanat\Documents\college\OOP\Комплексный калькулятор\obj\Debug\net8.0\ComplexCalculator.dll
+C:\Users\fanat\Documents\college\OOP\Комплексный калькулятор\obj\Debug\net8.0\refint\ComplexCalculator.dll
+C:\Users\fanat\Documents\college\OOP\Комплексный калькулятор\obj\Debug\net8.0\ComplexCalculator.pdb
+C:\Users\fanat\Documents\college\OOP\Комплексный калькулятор\obj\Debug\net8.0\ComplexCalculator.genruntimeconfig.cache
+C:\Users\fanat\Documents\college\OOP\Комплексный калькулятор\obj\Debug\net8.0\ref\ComplexCalculator.dll
